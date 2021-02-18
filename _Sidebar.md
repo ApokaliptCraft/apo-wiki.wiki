@@ -1,4 +1,4 @@
-#Navigace
+# Navigace
 * Itemy
 * Bossové
 * Postavy
